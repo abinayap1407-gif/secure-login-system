@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Secure Login</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Secure Login</h1>
+    <p>Sign in to access your account.</p>
+    <form method="POST" action="/login">
+      <label>Email</label>
+      <input name="email" type="email" maxlength="254" required>
+      <label>Password</label>
+      <input name="password" type="password" minlength="8" maxlength="72" required>
+      <button type="submit">Login</button>
+    </form>
+    <p>New user? <a href="/register">Create an account</a></p>
+  </main>
+</body>
+</html>
