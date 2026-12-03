@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create Account</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Create Account</h1>
+    <p>Register to use the Secure Login System.</p>
+    <form method="POST" action="/register">
+      <label>Username</label>
+      <input name="username" type="text" minlength="3" maxlength="25" pattern="[A-Za-z0-9]+" required>
+      <label>Email</label>
+      <input name="email" type="email" maxlength="254" required>
+      <label>Password</label>
+      <input name="password" type="password" minlength="8" maxlength="72" required>
+      <small>Password must contain at least 8 characters.</small>
+      <button type="submit">Register</button>
+    </form>
+    <p>Already registered? <a href="/login">Login here</a></p>
+  </main>
+</body>
+</html>
